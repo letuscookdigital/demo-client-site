@@ -1,3 +1,5 @@
 body{font-family:Cairo,Arial,sans-serif;margin:0;background:#fff8ee;color:#2b1d0e;text-align:center}
 header{background:#001f3f;color:#fff;padding:40px 16px}
-.cta{display:inline-block;background:#c2410c;color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;margin:20px}
+.cta, .whatsapp-btn{display:inline-block;padding:12px 26px;border-radius:30px;text-decoration:none;margin:10px;font-weight:bold}
+.cta{background:#c2410c;color:#fff}
+.whatsapp-btn{background:#25D366;color:#fff}
